@@ -5,7 +5,7 @@ Give Gemini current market intelligence and TradingWizard bot context through on
 ## Install
 
 ```bash
-gemini extensions install HugoRS00/wiz-gemini-extension --auto-update
+gemini extensions install https://github.com/HugoRS00/wiz-gemini-extension --auto-update
 ```
 
 Restart Gemini CLI after installation. Then try:

@@ -1,0 +1,13 @@
+description = "Build a current market brief from Wiz market and bot data."
+
+prompt = """
+Use the TradingWizard MCP tools to produce a concise current market brief.
+
+Cover:
+1. Market regime and mood, including Fear & Greed, VIX, and the US 10-year yield when available.
+2. Important Market Track events and the leading market movers.
+3. What the public global bots are seeing and the strongest ranked opportunities.
+4. Current Bot Fund performance.
+
+Show freshness or timestamps supplied by the tools. Separate observed data from your interpretation. If one source is unavailable, say so and continue with the remaining verified data. End with three conditions worth watching, not a buy or sell instruction.
+"""

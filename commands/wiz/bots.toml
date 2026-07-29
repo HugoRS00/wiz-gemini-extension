@@ -1,0 +1,14 @@
+description = "Summarize Wiz global bots, opportunities, and Bot Fund performance."
+
+prompt = """
+Use the TradingWizard MCP tools to summarize the public global bots, ranked opportunities, and Bot Fund performance.
+
+Make the answer easy to scan:
+- Leading bot reads
+- Areas of agreement and disagreement
+- Highest-ranked opportunities and why they rank
+- Bot Fund performance and its stated period
+- Freshness and important limitations
+
+Do not treat a bot read as a guaranteed outcome. If the user added an asset, market, or timeframe after the command, focus the comparison on it: {{args}}
+"""

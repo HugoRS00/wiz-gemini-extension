@@ -1,0 +1,13 @@
+{
+  "name": "wiz-by-tradingwizard",
+  "version": "1.0.0",
+  "description": "Live market intelligence, global trading bots, and TradingWizard account tools inside Gemini CLI.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "tradingwizard": {
+      "httpUrl": "https://www.tradingwizard.ai/api/mcp",
+      "timeout": 60000,
+      "description": "Wiz by TradingWizard: public markets and global bots, with OAuth for private account tools."
+    }
+  }
+}

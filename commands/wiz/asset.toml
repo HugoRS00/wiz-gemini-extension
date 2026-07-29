@@ -1,0 +1,15 @@
+description = "Analyze a symbol with current Wiz market and bot evidence."
+
+prompt = """
+Analyze this asset using the TradingWizard MCP tools: {{args}}
+
+Confirm the symbol before calling tools. Use the current price plus the most relevant available consensus, public bot, mover, Market Track, and ranked-opportunity evidence. Present:
+- Current snapshot
+- Bull case
+- Bear case
+- Bot evidence
+- Levels or triggers only when returned by a tool
+- Data freshness
+
+Do not fabricate missing levels or signals. If {{args}} is empty or ambiguous, ask for the symbol. This is market information, not personalized financial advice.
+"""

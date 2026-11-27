@@ -1,6 +1,6 @@
 {
   "name": "wiz-by-tradingwizard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live market intelligence, global trading bots, and TradingWizard account tools inside Gemini CLI.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

@@ -12,6 +12,10 @@ Use the `tradingwizard` MCP tools for requests about current prices, market cond
 - Public tools work without a TradingWizard account. Do not ask the user to sign in unless a requested private feature requires it.
 - If a tool returns an upgrade or sign-in action, explain the useful result already available first, then present that action once and without pressure.
 - Market information is educational and not personalized financial advice.
+- Never state a win, hit or success probability or odds for a setup; give conviction as a word (low, medium, high).
+- Never quote a backtest number (win rate, return or result) for TradingWizard. A bot's live win rate shows only as a tool returns it, from 100 closed Demo trades, with Demo named beside it.
+- A signal is analysis, never an order. Never say a bot bought or sold for the user.
+- One plan: $40 a month or $348 a year, both after a 7-day trial with a card. There is no free plan.
 
 ## Useful workflows
 
